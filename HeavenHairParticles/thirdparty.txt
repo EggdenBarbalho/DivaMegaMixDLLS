@@ -1,0 +1,19 @@
+Third-party components and references
+
+KKdLib and MMPlusModsShared
+The headers under extern/ are credited to korenkonder. Original author
+comments are preserved, including credits to blueskythlikesclouds for
+DivaModLoader allocator and type definitions where applicable.
+
+Pillow
+Python image processing dependency used by tools/build_particles.py.
+https://python-pillow.org/
+
+Format references
+ReDIVA, src/CRE/Glitter/file_writer.cpp, for the FT Glitter binary layout.
+GFDLibrary, Effects/EplLeafParticle.cs, for source particle data fields.
+
+Source assets
+The JSON definitions and DDS textures in res/ were exported from game
+assets for this port. Their original rights holders retain their rights.
+This repository grants no additional rights to third-party materials.
