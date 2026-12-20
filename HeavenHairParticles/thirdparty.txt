@@ -1,0 +1,21 @@
+Third-party components and references
+
+Game layout references
+The MM+ x64 field offsets, array strides and bone indices in game_layout.h
+were checked against an earlier build using korenkonder's MMPlusModsShared
+and KKdLib headers. Those headers are not distributed with this version.
+The earlier headers also credited blueskythlikesclouds for DivaModLoader
+allocator and type definitions.
+
+Pillow
+Python image processing dependency used by tools/build_particles.py.
+https://python-pillow.org/
+
+Format references
+ReDIVA, src/CRE/Glitter/file_writer.cpp, for the FT Glitter binary layout.
+GFDLibrary, Effects/EplLeafParticle.cs, for source particle data fields.
+
+Source assets
+The JSON definitions and DDS textures in res/ were exported from game
+assets for this port. Their original rights holders retain their rights.
+This repository grants no additional rights to third-party materials.

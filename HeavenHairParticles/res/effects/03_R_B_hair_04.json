@@ -1,0 +1,825 @@
+{
+  "attachment": {
+    "sourceModel": "dance/player/pc014_23.GMD",
+    "effectIndex": 3,
+    "attachedSourceBoneIndex": 191,
+    "attachedSourceBoneName": "R_B_hair_04",
+    "emitters": [
+      {
+        "name": "P-SPARK0",
+        "type": 1
+      },
+      {
+        "name": "P-SPARK0",
+        "type": 1
+      },
+      {
+        "name": "P-SPARK0",
+        "type": 1
+      }
+    ]
+  },
+  "effect": {
+    "node": 191,
+    "flags": {},
+    "_scenegraph": {
+      "nodes": [
+        {
+          "parent_idx": -1,
+          "name_bytes": "",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bind_pose_matrix": null,
+          "unknown_float": 1.0,
+          "properties": []
+        },
+        {
+          "parent_idx": 0,
+          "name_bytes": "",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bind_pose_matrix": null,
+          "unknown_float": 1.0,
+          "properties": []
+        },
+        {
+          "parent_idx": 0,
+          "name_bytes": "",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bind_pose_matrix": null,
+          "unknown_float": 1.0,
+          "properties": []
+        },
+        {
+          "parent_idx": 0,
+          "name_bytes": "",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "bind_pose_matrix": null,
+          "unknown_float": 1.0,
+          "properties": []
+        }
+      ],
+      "meshes": [],
+      "cameras": [],
+      "lights": [],
+      "epls": [],
+      "epl_leaves": [
+        {
+          "node": 1,
+          "binary": {
+            "unknown_0x00": null,
+            "unknown_0x08": null,
+            "flags": {},
+            "name": {
+              "string": "P-SPARK0",
+              "string_hash": 3815007833
+            },
+            "type": 1,
+            "unknown_0x1C": 2,
+            "payload": {
+              "type": 2,
+              "unknown_0x04": 1,
+              "particle_emitter": {
+                "unknown_0x00": 4,
+                "unknown_0x04": 0.30000001192092896,
+                "unknown_0x08": 19771022,
+                "unknown_0x0C": 0.0,
+                "unknown_0x10": [
+                  0.019999999552965164,
+                  0.0
+                ],
+                "unknown_0x18": null,
+                "unknown_0x20": null,
+                "unknown_0x28": 0.8980392217636108,
+                "unknown_0x2C": 2,
+                "unknown_0x30": [
+                  0.14393937587738037,
+                  0.7803029417991638
+                ],
+                "unknown_0x38": {
+                  "type": 2,
+                  "payload": [
+                    4294967295,
+                    570380799,
+                    1434517503,
+                    3372155391
+                  ],
+                  "unknown_0x14": [
+                    0.1177370697259903,
+                    0.4571862518787384,
+                    0.4281344413757324,
+                    0.9464834332466125
+                  ],
+                  "unknown_0x24": "#�?�W(kv}B���+�Գ<�����(֬�o��������`�t�\b�$��",
+                  "unknown_0x52": 0
+                },
+                "unknown_0x3C": 0.0,
+                "unknown_0x40": {
+                  "type": 3,
+                  "payload": [
+                    1.0,
+                    1.0,
+                    5.0,
+                    2.0,
+                    1.0,
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  "unknown_0x14": [
+                    0.33828383684158325,
+                    0.0957096517086029,
+                    0.8844890594482422,
+                    0.5429041385650635
+                  ],
+                  "unknown_0x24": "\u0003a\u0007k\f\u0000\u0011\"\u0016�\u001c�#R*F1�9kA�JdS�]Eg�rg~\u0006���񦒶�ɟ�3",
+                  "unknown_0x52": 0
+                },
+                "unknown_0x44": 1.0,
+                "unknown_0x48": 1.0,
+                "unknown_0x50": null,
+                "unknown_0x54": {
+                  "type": null,
+                  "payload": null,
+                  "unknown_0x14": null,
+                  "unknown_0x24": null
+                },
+                "unknown_0x58": [
+                  0.0,
+                  0.0
+                ],
+                "unknown_0x5C": [
+                  0.5,
+                  0.10000000149011612
+                ],
+                "unknown_0x60": 0.0010000000474974513,
+                "unknown_0x64": 0,
+                "unknown_0x68": 0,
+                "unknown_0x6C": 0.0,
+                "unknown_0x70": 0.20000000298023224,
+                "unknown_0x74": 1.0,
+                "payload": {
+                  "unknown_0x00": [
+                    0.0,
+                    40.0
+                  ],
+                  "unknown_0x08": [
+                    0.0,
+                    0.0
+                  ],
+                  "unknown_0x10": [
+                    -1.0,
+                    2.0
+                  ],
+                  "unknown_0x18": [
+                    -1.0,
+                    2.0
+                  ],
+                  "unknown_0x20": [
+                    0.0,
+                    0.0
+                  ],
+                  "unknown_0x24": 0.0
+                }
+              },
+              "embedded_file": {
+                "name": {
+                  "string": "miku_shikaku.dds",
+                  "string_hash": 2842559525
+                },
+                "embed_type": 2,
+                "unknown_0x06": null,
+                "filetype": 1,
+                "payload_size": 2872,
+                "payload": {
+                  "bytes": 2872,
+                  "sha256": "6850b6ff94abb33db4bfc47061ec46bf63990fbe18bc959dade368fc1b8f6646"
+                }
+              }
+            }
+          }
+        },
+        {
+          "node": 2,
+          "binary": {
+            "unknown_0x00": null,
+            "unknown_0x08": null,
+            "flags": {},
+            "name": {
+              "string": "P-SPARK0",
+              "string_hash": 3815007833
+            },
+            "type": 1,
+            "unknown_0x1C": 2,
+            "payload": {
+              "type": 2,
+              "unknown_0x04": 1,
+              "particle_emitter": {
+                "unknown_0x00": 4,
+                "unknown_0x04": 0.5,
+                "unknown_0x08": 19771022,
+                "unknown_0x0C": 0.0,
+                "unknown_0x10": [
+                  0.009999999776482582,
+                  0.009999999776482582
+                ],
+                "unknown_0x18": null,
+                "unknown_0x20": null,
+                "unknown_0x28": 0.8980392217636108,
+                "unknown_0x2C": 2,
+                "unknown_0x30": [
+                  0.14393937587738037,
+                  0.7803029417991638
+                ],
+                "unknown_0x38": {
+                  "type": 2,
+                  "payload": [
+                    4294967295,
+                    570380799,
+                    1434517503,
+                    4253548543
+                  ],
+                  "unknown_0x14": [
+                    0.1177370697259903,
+                    0.4571862518787384,
+                    0.4281344413757324,
+                    0.9464834332466125
+                  ],
+                  "unknown_0x24": "#�?�W(kv}B���+�Գ<�����(֬�o��������`�t�\b�$��",
+                  "unknown_0x52": 0
+                },
+                "unknown_0x3C": 0.0,
+                "unknown_0x40": {
+                  "type": 3,
+                  "payload": [
+                    1.0,
+                    1.0,
+                    5.0,
+                    2.0,
+                    1.0,
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  "unknown_0x14": [
+                    0.33828383684158325,
+                    0.0957096517086029,
+                    0.8844890594482422,
+                    0.5429041385650635
+                  ],
+                  "unknown_0x24": "\u0003a\u0007k\f\u0000\u0011\"\u0016�\u001c�#R*F1�9kA�JdS�]Eg�rg~\u0006���񦒶�ɟ�3",
+                  "unknown_0x52": 0
+                },
+                "unknown_0x44": 1.0,
+                "unknown_0x48": 1.0,
+                "unknown_0x50": null,
+                "unknown_0x54": {
+                  "type": null,
+                  "payload": null,
+                  "unknown_0x14": null,
+                  "unknown_0x24": null
+                },
+                "unknown_0x58": [
+                  0.0,
+                  0.0
+                ],
+                "unknown_0x5C": [
+                  0.5,
+                  0.10000000149011612
+                ],
+                "unknown_0x60": 0.0010000000474974513,
+                "unknown_0x64": 0,
+                "unknown_0x68": 0,
+                "unknown_0x6C": 0.0,
+                "unknown_0x70": 0.20000000298023224,
+                "unknown_0x74": 1.0,
+                "payload": {
+                  "unknown_0x00": [
+                    0.0,
+                    40.0
+                  ],
+                  "unknown_0x08": [
+                    0.0,
+                    0.0
+                  ],
+                  "unknown_0x10": [
+                    -1.0,
+                    2.0
+                  ],
+                  "unknown_0x18": [
+                    -1.0,
+                    2.0
+                  ],
+                  "unknown_0x20": [
+                    0.0,
+                    0.0
+                  ],
+                  "unknown_0x24": 0.0
+                }
+              },
+              "embedded_file": {
+                "name": {
+                  "string": "miku_hart.dds",
+                  "string_hash": 3601825422
+                },
+                "embed_type": 2,
+                "unknown_0x06": null,
+                "filetype": 1,
+                "payload_size": 2872,
+                "payload": {
+                  "bytes": 2872,
+                  "sha256": "d90ab5784bdeca7b999ef0917dc21c1f3bf1df2af87f66ff66e8d0d39ed53e74"
+                }
+              }
+            }
+          }
+        },
+        {
+          "node": 3,
+          "binary": {
+            "unknown_0x00": null,
+            "unknown_0x08": null,
+            "flags": {},
+            "name": {
+              "string": "P-SPARK0",
+              "string_hash": 3815007833
+            },
+            "type": 1,
+            "unknown_0x1C": 2,
+            "payload": {
+              "type": 2,
+              "unknown_0x04": 1,
+              "particle_emitter": {
+                "unknown_0x00": 4,
+                "unknown_0x04": 0.5,
+                "unknown_0x08": 19771022,
+                "unknown_0x0C": 0.0,
+                "unknown_0x10": [
+                  0.009999999776482582,
+                  0.009999999776482582
+                ],
+                "unknown_0x18": null,
+                "unknown_0x20": null,
+                "unknown_0x28": 1.0,
+                "unknown_0x2C": 2,
+                "unknown_0x30": [
+                  0.14393937587738037,
+                  0.7803029417991638
+                ],
+                "unknown_0x38": {
+                  "type": 2,
+                  "payload": [
+                    4294967295,
+                    570380799,
+                    1434517503,
+                    3372155391
+                  ],
+                  "unknown_0x14": [
+                    0.1177370697259903,
+                    0.4571862518787384,
+                    0.4281344413757324,
+                    0.9464834332466125
+                  ],
+                  "unknown_0x24": "#�?�W(kv}B���+�Գ<�����(֬�o��������`�t�\b�$��",
+                  "unknown_0x52": 0
+                },
+                "unknown_0x3C": 0.0,
+                "unknown_0x40": {
+                  "type": 3,
+                  "payload": [
+                    1.0,
+                    1.0,
+                    5.0,
+                    2.0,
+                    1.0,
+                    1.0,
+                    0.0,
+                    0.0
+                  ],
+                  "unknown_0x14": [
+                    0.33828383684158325,
+                    0.0957096517086029,
+                    0.8844890594482422,
+                    0.5429041385650635
+                  ],
+                  "unknown_0x24": "\u0003a\u0007k\f\u0000\u0011\"\u0016�\u001c�#R*F1�9kA�JdS�]Eg�rg~\u0006���񦒶�ɟ�3",
+                  "unknown_0x52": 0
+                },
+                "unknown_0x44": 1.0,
+                "unknown_0x48": 1.0,
+                "unknown_0x50": null,
+                "unknown_0x54": {
+                  "type": null,
+                  "payload": null,
+                  "unknown_0x14": null,
+                  "unknown_0x24": null
+                },
+                "unknown_0x58": [
+                  0.0,
+                  0.0
+                ],
+                "unknown_0x5C": [
+                  0.5,
+                  0.10000000149011612
+                ],
+                "unknown_0x60": 0.0010000000474974513,
+                "unknown_0x64": 0,
+                "unknown_0x68": 0,
+                "unknown_0x6C": 0.0,
+                "unknown_0x70": 0.20000000298023224,
+                "unknown_0x74": 1.0,
+                "payload": {
+                  "unknown_0x00": [
+                    0.0,
+                    40.0
+                  ],
+                  "unknown_0x08": [
+                    0.0,
+                    0.0
+                  ],
+                  "unknown_0x10": [
+                    -1.0,
+                    2.0
+                  ],
+                  "unknown_0x18": [
+                    -1.0,
+                    2.0
+                  ],
+                  "unknown_0x20": [
+                    0.0,
+                    0.0
+                  ],
+                  "unknown_0x24": 0.0
+                }
+              },
+              "embedded_file": {
+                "name": {
+                  "string": "miku_onpu_16.dds",
+                  "string_hash": 601104986
+                },
+                "embed_type": 2,
+                "unknown_0x06": null,
+                "filetype": 1,
+                "payload_size": 2872,
+                "payload": {
+                  "bytes": 2872,
+                  "sha256": "3be183cd39869e672c4c0bbb957556c95db7f65f8da794908af57e8a718640f9"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "animation": {
+      "flags": {},
+      "unknown_0x04": 30.0,
+      "animation": {
+        "flags": {},
+        "duration": 4.0,
+        "controller_count": 3,
+        "track_count": 0,
+        "anim_buffer_size": 0,
+        "controllers": [
+          {
+            "type": 1,
+            "target_id": 101971584,
+            "target_name": {
+              "string": "",
+              "string_hash": null
+            },
+            "tracks": {
+              "_SizedObjArray__member_type": {
+                "__module__": "gfs_tools.src.FileFormats.GFS.SubComponents.Animations.Binary.AnimTrack",
+                "__init__": {},
+                "__repr__": {},
+                "exbip_rw": {},
+                "__dict__": "<attribute '__dict__' of 'AnimationTrackBinary' objects>",
+                "__weakref__": "<attribute '__weakref__' of 'AnimationTrackBinary' objects>",
+                "__doc__": null
+              },
+              "count": 3,
+              "data": [
+                {
+                  "keyframe_type": 17,
+                  "keyframe_count": 0,
+                  "frames": [],
+                  "values": [],
+                  "base_position": [
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "base_scale": [
+                    1.0,
+                    1.0,
+                    1.0
+                  ]
+                },
+                {
+                  "keyframe_type": 18,
+                  "keyframe_count": 0,
+                  "frames": [],
+                  "values": [],
+                  "base_position": [
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "base_scale": [
+                    1.0,
+                    1.0,
+                    1.0
+                  ]
+                },
+                {
+                  "keyframe_type": 19,
+                  "keyframe_count": 0,
+                  "frames": [],
+                  "values": [],
+                  "base_position": [
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "base_scale": [
+                    1.0,
+                    1.0,
+                    1.0
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "type": 1,
+            "target_id": 101972128,
+            "target_name": {
+              "string": "",
+              "string_hash": null
+            },
+            "tracks": {
+              "_SizedObjArray__member_type": {
+                "__module__": "gfs_tools.src.FileFormats.GFS.SubComponents.Animations.Binary.AnimTrack",
+                "__init__": {},
+                "__repr__": {},
+                "exbip_rw": {},
+                "__dict__": "<attribute '__dict__' of 'AnimationTrackBinary' objects>",
+                "__weakref__": "<attribute '__weakref__' of 'AnimationTrackBinary' objects>",
+                "__doc__": null
+              },
+              "count": 3,
+              "data": [
+                {
+                  "keyframe_type": 17,
+                  "keyframe_count": 0,
+                  "frames": [],
+                  "values": [],
+                  "base_position": [
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "base_scale": [
+                    1.0,
+                    1.0,
+                    1.0
+                  ]
+                },
+                {
+                  "keyframe_type": 18,
+                  "keyframe_count": 0,
+                  "frames": [],
+                  "values": [],
+                  "base_position": [
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "base_scale": [
+                    1.0,
+                    1.0,
+                    1.0
+                  ]
+                },
+                {
+                  "keyframe_type": 19,
+                  "keyframe_count": 0,
+                  "frames": [],
+                  "values": [],
+                  "base_position": [
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "base_scale": [
+                    1.0,
+                    1.0,
+                    1.0
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "type": 1,
+            "target_id": 101972672,
+            "target_name": {
+              "string": "",
+              "string_hash": null
+            },
+            "tracks": {
+              "_SizedObjArray__member_type": {
+                "__module__": "gfs_tools.src.FileFormats.GFS.SubComponents.Animations.Binary.AnimTrack",
+                "__init__": {},
+                "__repr__": {},
+                "exbip_rw": {},
+                "__dict__": "<attribute '__dict__' of 'AnimationTrackBinary' objects>",
+                "__weakref__": "<attribute '__weakref__' of 'AnimationTrackBinary' objects>",
+                "__doc__": null
+              },
+              "count": 3,
+              "data": [
+                {
+                  "keyframe_type": 17,
+                  "keyframe_count": 0,
+                  "frames": [],
+                  "values": [],
+                  "base_position": [
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "base_scale": [
+                    1.0,
+                    1.0,
+                    1.0
+                  ]
+                },
+                {
+                  "keyframe_type": 18,
+                  "keyframe_count": 0,
+                  "frames": [],
+                  "values": [],
+                  "base_position": [
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "base_scale": [
+                    1.0,
+                    1.0,
+                    1.0
+                  ]
+                },
+                {
+                  "keyframe_type": 19,
+                  "keyframe_count": 0,
+                  "frames": [],
+                  "values": [],
+                  "base_position": [
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "base_scale": [
+                    1.0,
+                    1.0,
+                    1.0
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "epls": {
+          "_SizedObjArray__member_type": {
+            "__module__": "gfs_tools.src.FileFormats.GFS.SubComponents.Animations.Binary.AnimationBinary",
+            "__init__": {},
+            "exbip_rw": {},
+            "__dict__": "<attribute '__dict__' of 'EPLEntry' objects>",
+            "__weakref__": "<attribute '__weakref__' of 'EPLEntry' objects>",
+            "__doc__": null
+          },
+          "count": 0,
+          "data": []
+        },
+        "lookat_animations": null,
+        "extra_track_data": null,
+        "bounding_box_max_dims": null,
+        "bounding_box_min_dims": null,
+        "speed": null,
+        "properties": {
+          "_SizedObjArray__member_type": {
+            "__module__": "gfs_tools.src.FileFormats.GFS.SubComponents.CommonStructures.CustomProperty.Binary",
+            "__init__": {},
+            "__repr__": {},
+            "exbip_rw": {},
+            "__dict__": "<attribute '__dict__' of 'PropertyBinary' objects>",
+            "__weakref__": "<attribute '__weakref__' of 'PropertyBinary' objects>",
+            "__doc__": null
+          },
+          "count": 0,
+          "data": []
+        }
+      },
+      "epl_controllers": {
+        "_SizedObjArray__member_type": {
+          "__module__": "gfs_tools.src.FileFormats.GFS.SubComponents.CommonStructures.SceneNode.EPL.EPLAnimationBinary",
+          "__init__": {},
+          "__repr__": {},
+          "exbip_rw": {},
+          "__dict__": "<attribute '__dict__' of 'EPLAnimationController' objects>",
+          "__weakref__": "<attribute '__weakref__' of 'EPLAnimationController' objects>",
+          "__doc__": null
+        },
+        "count": 4,
+        "data": [
+          {
+            "unknown_0x00": 0.0,
+            "unknown_0x04": 3.9666666984558105,
+            "controller_idx": -1,
+            "unknown_0x0C": 0
+          },
+          {
+            "unknown_0x00": 0.0,
+            "unknown_0x04": 3.9666666984558105,
+            "controller_idx": 0,
+            "unknown_0x0C": 1
+          },
+          {
+            "unknown_0x00": 0.0,
+            "unknown_0x04": 3.9666666984558105,
+            "controller_idx": 1,
+            "unknown_0x0C": 2
+          },
+          {
+            "unknown_0x00": 0.0,
+            "unknown_0x04": 3.9666666984558105,
+            "controller_idx": 2,
+            "unknown_0x0C": 3
+          }
+        ]
+      }
+    },
+    "unknown": 0
+  }
+}
